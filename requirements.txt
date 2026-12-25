@@ -1,0 +1,48 @@
+ ============================================================
+ Password Strength & Security Checker — requirements.txt
+ ============================================================
+
+ This project uses ONLY the Python standard library for its
+ core functionality:
+
+   - re            (password pattern analysis)
+   - hashlib       (SHA-1 hashing for k-anonymity breach check)
+   - urllib.request / urllib.error  (HTTP calls)
+   - json          (API response parsing)
+#
+ Therefore, NO third-party packages are required to run
+ password_checker.py.
+#
+ Python version: 3.7+
+#
+ The lines below are OPTIONAL — they are only needed if you
+ choose to extend the project (see "Extending the Project"
+ in README.md).
+ ============================================================
+
+
+# --- Optional: nicer CLI output (tables, colors) ---
+# rich>=13.7.0
+
+# --- Optional: HTTP requests with better ergonomics ---
+# (urllib works fine, but `requests` is more convenient)
+# requests>=2.31.0
+
+# --- Optional: web UI (Flask) ---
+# Flask>=3.0.0
+
+# --- Optional: desktop GUI (PyQt) ---
+# PyQt6>=6.6.0
+
+# --- Optional: testing ---
+# pytest>=8.0.0
+# pytest-cov>=4.1.0
+
+# --- Optional: environment variable management ---
+# python-dotenv>=1.0.0
+
+# --- Optional: data analysis for bulk mode ---
+# pandas>=2.1.0
+
+# --- Optional: password entropy estimation ---
+# zxcvbn>=4.4.28
